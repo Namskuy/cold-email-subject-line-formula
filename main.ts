@@ -1,11 +1,11 @@
-// The Cold-Email Subject Line Formula — tier-check v3
-// Their own promise, contradicted by their own flow, is the hook:
-// no invented loss figure, nothing that fits another company.
+// The Cold-Email Subject Line Formula — tier-check v4
+// Two-sided proof: their exact promise quoted against their exact
+// opposite, so the subject proves itself before it is opened.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Formula: [Name], your [page] promises '[exact promise]' but [step] [does opposite] — intentional? Example: Maya, your pricing page promises 'no card required' but signup asks for one — intentional?";
+  "Formula: [Name], your [page] promises '[exact promise]' but [step] says '[exact opposite]' — intentional? Example: Maya, your pricing page promises 'no card required' but signup step 2 says 'card required to continue' — intentional?";
 
 // Brief: one reusable formula plus one filled example, under 40 words.
 const words = ENTRY.split(/\s+/).filter(Boolean).length;
@@ -18,6 +18,10 @@ if (chars < 1 || chars > 280 || !ENTRY.trim()) {
 }
 if (!ENTRY.includes("Example:") || ENTRY.includes("\n")) {
   throw new Error("entry needs its filled example on one line");
+}
+// The example must mirror the formula: promise quote, step, opposite quote.
+for (const mirror of ["'no card required'", "step 2", "'card required to continue'"]) {
+  if (!ENTRY.includes(mirror)) throw new Error(`example missing ${mirror}`);
 }
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";

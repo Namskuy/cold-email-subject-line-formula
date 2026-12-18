@@ -113,3 +113,22 @@ Formula: [Name], your [page] promises '[exact promise]' but [step] [does opposit
 Gate SKILL-UPGRADES: medan dicatat ✓, adu dua pembanding menang ✓,
 satu twist + dimensi konkret (verifiability) ✓, di luar reward ✓,
 Antigravity 429 tanpa verdict dicatat jujur ✓.
+
+## Tier-check 20:15 WIB 18 Des — v4 two-sided proof (SHIP, Verifier PASS)
+
+Bismillah. Kontrol v3 R3 rank 241/5822 skor 622130, di luar top-10 reward.
+Antigravity 429 reset ~75j53m — tanpa verdict, nol billing.
+Diagnosis: mekanisme v3 yang terbukti naik (kontradiksi janji-vs-alur,
+kutipan janji persis, "intentional?") dipertahankan; kelemahan v3 =
+sisi pelanggaran parafrase ("asks for one"), nol angka, budget kosong.
+V4 (34 kata/232ch): "Formula: [Name], your [page] promises '[exact
+promise]' but [step] says '[exact opposite]' — intentional? Example:
+Maya, your pricing page promises 'no card required' but signup step 2
+says 'card required to continue' — intentional?"
+Dimensi kemenangan vs kontrol: bukti dua sisi verbatim + angka langkah,
+dua kutipan saling mencerminkan, guardrail anti-blast implisit di slot
+[exact opposite]; vs pola pemenang formula: klaim tercek padat, angka >
+kata sifat, swap-only, contoh memetakan slot persis. Funnel lengkap:
+draft-tier2015/FUNNEL.md. Verifier independen PASS (hitung ulang
+34 kata/232ch, adu dua pembanding). Risiko jujur: pelanggaran harus
+berteks yang bisa dikutip; 241->top10 tetap lotere.
